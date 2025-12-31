@@ -61,14 +61,12 @@ I am pursuing GSoC to:
 
 ## Open Source Contributions
 
-This section will contain direct links to my pull requests
-submitted to open-source projects.
-
 - Practice contribution (GitHub workflow):
-  (link will be added)
+  https://github.com/firstcontributions/first-contributions/pull/109492
 
 - Python project contribution:
-  (link will be added)
+  (to be added)
+
 
 ---
 
